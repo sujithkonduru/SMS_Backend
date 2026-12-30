@@ -1,0 +1,7 @@
+D:\Downloads\rust_learning\target-cli\debug\build\tokio-macros/703b8ae17511669f\out\tokio_macros-703b8ae17511669f.d: C:\Users\USER\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tokio-macros-2.7.2\src\lib.rs C:\Users\USER\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tokio-macros-2.7.2\src\entry.rs C:\Users\USER\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tokio-macros-2.7.2\src\select.rs
+
+D:\Downloads\rust_learning\target-cli\debug\build\tokio-macros/703b8ae17511669f\out\tokio_macros-703b8ae17511669f.dll: C:\Users\USER\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tokio-macros-2.7.2\src\lib.rs C:\Users\USER\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tokio-macros-2.7.2\src\entry.rs C:\Users\USER\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tokio-macros-2.7.2\src\select.rs
+
+C:\Users\USER\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tokio-macros-2.7.2\src\lib.rs:
+C:\Users\USER\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tokio-macros-2.7.2\src\entry.rs:
+C:\Users\USER\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tokio-macros-2.7.2\src\select.rs:
